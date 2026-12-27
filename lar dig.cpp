@@ -1,16 +1,24 @@
+
+
 #include<iostream>
 using namespace std;
 
 class demo{
 
-        int n = 12345;
-        int rev = 0;
+        int n = 58321;
+        int max = 0;
 
         while (n > 0) {
+
             int rem = n % 10;
-            rev = rev * 10 + rem;
+
+            if (rem > max) {
+                max = rem;
+            }
+
             n = n / 10;
         }
 
-        System.out.println("Reverse = " + rev);
+        System.out.println("Largest digit = " + max);
     }
+}
